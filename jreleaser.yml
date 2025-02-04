@@ -1,0 +1,31 @@
+project:
+  name: pom
+  version: 2025.02.04
+  description: Annotations for generating pom.xml and related files.
+  longDescription: Annotations for generating pom.xml and related files.
+  links:
+    homepage: https://github.com/bowbahdoe/pom
+  authors:
+    - Ethan McCue
+  license: APACHE-2.0
+  inceptionYear: 2025
+  versionPattern: CHRONVER
+  java:
+    mainModule: dev.mccue.pom
+    groupId: dev.mccue
+
+signing:
+  active: ALWAYS
+  armored: true
+
+deploy:
+  maven:
+    nexus2:
+      maven-central:
+        active: ALWAYS
+        url: https://s01.oss.sonatype.org/service/local
+        snapshotUrl: https://s01.oss.sonatype.org/content/repositories/snapshots/
+        closeRepository: false
+        releaseRepository: false
+        stagingRepositories:
+          - build/staging
